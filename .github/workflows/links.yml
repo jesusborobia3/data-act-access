@@ -1,0 +1,16 @@
+name: links
+# Weekly link check. Fails (red badge, e-mail to the repo owner) only when a
+# link is gone (404/410). Bot-blocked links (403, timeouts) are listed in the
+# job summary as "unsure".
+on:
+  schedule: [{ cron: "17 6 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 linkcheck.py --summary "$GITHUB_STEP_SUMMARY"

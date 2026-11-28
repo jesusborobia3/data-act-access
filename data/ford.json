@@ -13,9 +13,9 @@
   ],
   "cost": "free",
   "cost_notes": "No fee for the user is stated; Ford says the law lets it charge third parties it sends your data to, not you.",
-  "request_url": "https://developer.ford.com/developer-eu",
+  "request_url": "https://developer.ford.com/",
   "docs_url": "https://www.ford.de/nuetzliche-informationen/geschaeftsbedingungen-und-datenschutz/eu-data-act",
-  "notes": "Two routes for Ford App users: a continuous API ('real time where technically possible') and a historical JSON file (from 12 Sep 2025, up to 1 GB) via privacy-auth.ford.com/euda. Car must be activated in the Ford App. Cloud keeps data 7 days by default.",
+  "notes": "Two routes for Ford App users: a continuous API ('real time where technically possible') and a historical JSON file (from 12 Sep 2025, up to 1 GB) via privacy-auth.ford.com/euda. Car must be activated in the Ford App. Cloud keeps data 7 days by default. The old deep link developer.ford.com/developer-eu returns 404 (2026-11-28); start from the portal home.",
   "community_reports": [
     {
       "summary": "evcc: private developer registration looks possible, not tested yet",

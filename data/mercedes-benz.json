@@ -10,11 +10,11 @@
   "delivery": "unknown",
   "formats": [],
   "cost": "unknown",
-  "request_url": "https://www.mercedes-benz.com/content/dam/brandhub/assets/privacy-overview/documents/Information-Notice-on-Connected-Vehicles-all-EU-languages.pdf",
-  "docs_url": "https://www.mercedes-benz.com/content/dam/brandhub/assets/privacy-overview/documents/Information-Notice-on-Connected-Vehicles-all-EU-languages.pdf",
-  "notes": "Mercedes-Benz Account → Privacy Center → 'Data Access EU Data Act' (company vehicles: Vehicle Manager in the Company Profile). Terms are in the account's EU Data Act subsection. Format and delay of the car download not documented publicly; the separate trucks portal lists JSON, XML and Protobuf.",
+  "request_url": "https://www.mercedes-benz.com/en/privacy-overview/",
+  "docs_url": "https://web.archive.org/web/20251121235305/https://www.mercedes-benz.com/content/dam/brandhub/assets/privacy-overview/documents/Information-Notice-on-Connected-Vehicles-all-EU-languages.pdf",
+  "notes": "Mercedes-Benz Account → Privacy Center → 'Data Access EU Data Act' (company vehicles: Vehicle Manager in the Company Profile). Terms are in the account's EU Data Act subsection. Format and delay of the car download not documented publicly; the separate trucks portal lists JSON, XML and Protobuf. The June 2025 information notice PDF returned 404 on 2026-11-28; linked here as the Wayback Machine copy of 2025-11-21.",
   "sources": [
-    "https://www.mercedes-benz.com/content/dam/brandhub/assets/privacy-overview/documents/Information-Notice-on-Connected-Vehicles-all-EU-languages.pdf",
+    "https://web.archive.org/web/20251121235305/https://www.mercedes-benz.com/content/dam/brandhub/assets/privacy-overview/documents/Information-Notice-on-Connected-Vehicles-all-EU-languages.pdf",
     "https://www.mercedes-benz-trucks.com/content/experience-fragments/brandhub/ie/en/footer_navigation/eu-data-act/master.html"
   ],
   "last_checked": "2026-11-28"

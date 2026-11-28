@@ -50,6 +50,14 @@ Mechanical, computed from the fields (see `dalib.grade`):
 
 Entries not re-checked for 180 days are flagged as stale on the site.
 
+## Checks
+
+- `check` workflow: `build.py --check` and the tests on every push and pull request.
+- `pages` workflow: builds `site/` and publishes it to GitHub Pages on every push to `main`.
+- `links` workflow: every Monday, `python3 linkcheck.py` checks all links in `data/`. It fails only on 404/410; bot-blocked links (403, timeouts) are listed as "unsure".
+
+How to add or fix a maker: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Tests
 
 ```bash
