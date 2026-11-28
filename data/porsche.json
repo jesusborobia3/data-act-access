@@ -1,0 +1,26 @@
+{
+  "id": "porsche",
+  "maker": "Porsche",
+  "brands": [
+    "Porsche"
+  ],
+  "category": "car",
+  "channel": "portal-download",
+  "delivery": "delayed",
+  "formats": [],
+  "cost": "unknown",
+  "request_url": "https://data.porsche.com",
+  "docs_url": "https://porschedrive.porsche.com/germany/en-DE/custom-page/data-act",
+  "notes": "Data is 'usually made available within 24 hours' of a request on data.porsche.com. Porsche says not all product data is transmitted, nor regularly or continuously. No API mentioned.",
+  "community_reports": [
+    {
+      "summary": "evcc: similar to VW, no real-time machine access, not usable for charging control",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://porschedrive.porsche.com/germany/en-DE/custom-page/data-act",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

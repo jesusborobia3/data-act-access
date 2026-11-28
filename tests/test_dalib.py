@@ -95,12 +95,27 @@ class RealData(unittest.TestCase):
     def test_all_entries_valid(self):
         entries, errors = load_all(ROOT / "data")
         self.assertEqual(errors, [])
-        self.assertGreaterEqual(len(entries), 8)
+        self.assertGreaterEqual(len(entries), 16)
 
     def test_every_entry_has_primary_or_report(self):
         for p in (ROOT / "data").glob("*.json"):
             e = json.loads(p.read_text(encoding="utf-8"))
             self.assertTrue(e["sources"], p.name)
+
+    # Entries still waiting for a maker-owned source (tracked as a good first issue).
+    NEEDS_PRIMARY = {"renault-group"}
+    COMMUNITY_HOSTS = ("github.com", "reddit.com", "community.home-assistant.io", "tff-forum.de")
+
+    def test_primary_source_unless_flagged(self):
+        from urllib.parse import urlparse
+        for p in (ROOT / "data").glob("*.json"):
+            e = json.loads(p.read_text(encoding="utf-8"))
+            primary = [s for s in e["sources"]
+                       if not urlparse(s).hostname.endswith(self.COMMUNITY_HOSTS)]
+            if e["id"] in self.NEEDS_PRIMARY:
+                self.assertFalse(primary, f"{p.name} has a primary source now: drop it from NEEDS_PRIMARY")
+            else:
+                self.assertTrue(primary, f"{p.name} cites only community sources")
 
 
 if __name__ == "__main__":

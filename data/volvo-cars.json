@@ -1,0 +1,26 @@
+{
+  "id": "volvo-cars",
+  "maker": "Volvo Cars",
+  "brands": [
+    "Volvo"
+  ],
+  "category": "car",
+  "channel": "portal-download",
+  "delivery": "unknown",
+  "formats": [],
+  "cost": "unknown",
+  "request_url": "https://data.volvocars.com",
+  "docs_url": "https://developer.volvocars.com",
+  "notes": "Sign in with Volvo ID to browse your car's data; 'Manage Sharing' sends a recipient a link to download it from the Volvo Cars Developer Portal. Delay, formats and cost not stated.",
+  "community_reports": [
+    {
+      "summary": "evcc: click-to-request access plus a limited developer API",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://data.volvocars.com",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

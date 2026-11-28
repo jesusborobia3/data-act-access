@@ -1,0 +1,27 @@
+{
+  "id": "hyundai",
+  "maker": "Hyundai Motor Europe",
+  "brands": [
+    "Hyundai",
+    "Genesis"
+  ],
+  "category": "car",
+  "channel": "email",
+  "delivery": "unknown",
+  "formats": [],
+  "cost": "unknown",
+  "request_url": "mailto:hcm.dataprotection@hyundai-europe.com",
+  "docs_url": "https://connected-mobility.hyundai.com/data-rights-de",
+  "notes": "Private users request their data by e-mail. Third-party apps can get data through the Vehicle Data API (OAuth2, developer portal at pleos.ai/playground) once the main user approves in the myHyundai / My Genesis app.",
+  "community_reports": [
+    {
+      "summary": "evcc users report API keys valid 90 days and, since Oct 2026, an automated unlock for private users",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://connected-mobility.hyundai.com/data-rights-de",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

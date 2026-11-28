@@ -1,0 +1,30 @@
+{
+  "id": "tesla",
+  "maker": "Tesla",
+  "brands": [
+    "Tesla"
+  ],
+  "category": "car",
+  "channel": "api",
+  "delivery": "realtime",
+  "formats": [
+    "JSON"
+  ],
+  "cost": "free-with-limits",
+  "cost_notes": "Fleet API is pay-per-use with a monthly account credit (GBP 8 on the UK page) that Tesla says covers streaming, 100 commands and 2 wakes a day for two cars.",
+  "request_url": "https://developer.tesla.com/en_gb",
+  "docs_url": "https://developer.tesla.com/docs/fleet-api",
+  "notes": "Fleet API with signal streaming. Tesla's Data Provision Disclosure also offers a data access request. Whether a metered API meets the Data Act's free-of-charge rule is disputed by users.",
+  "community_reports": [
+    {
+      "summary": "evcc users disagree on whether the free quota complies with the Data Act",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://developer.tesla.com/en_gb",
+    "https://digitalassets.tesla.com/tesla-contents/image/upload/Data-Provision-Disclosure-EN.pdf",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ford",
+  "maker": "Ford",
+  "brands": [
+    "Ford",
+    "Ford Pro"
+  ],
+  "category": "car",
+  "channel": "api",
+  "delivery": "realtime",
+  "formats": [
+    "JSON"
+  ],
+  "cost": "free",
+  "cost_notes": "No fee for the user is stated; Ford says the law lets it charge third parties it sends your data to, not you.",
+  "request_url": "https://developer.ford.com/developer-eu",
+  "docs_url": "https://www.ford.de/nuetzliche-informationen/geschaeftsbedingungen-und-datenschutz/eu-data-act",
+  "notes": "Two routes for Ford App users: a continuous API ('real time where technically possible') and a historical JSON file (from 12 Sep 2025, up to 1 GB) via privacy-auth.ford.com/euda. Car must be activated in the Ford App. Cloud keeps data 7 days by default.",
+  "community_reports": [
+    {
+      "summary": "evcc: private developer registration looks possible, not tested yet",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://www.ford.de/nuetzliche-informationen/geschaeftsbedingungen-und-datenschutz/eu-data-act",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

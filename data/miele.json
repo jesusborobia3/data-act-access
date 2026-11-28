@@ -1,0 +1,24 @@
+{
+  "id": "miele",
+  "maker": "Miele",
+  "brands": [
+    "Miele",
+    "Miele@home"
+  ],
+  "category": "appliance",
+  "channel": "api",
+  "delivery": "realtime",
+  "formats": [
+    "JSON",
+    "CSV"
+  ],
+  "cost": "unknown",
+  "request_url": "https://developer.miele.com/docs/welcome",
+  "docs_url": "https://developer.miele.com/eu-data-act",
+  "notes": "Program run, status, error and device data in real time via the Miele app or the Miele JSON APIs. A cumulative CSV report (not real time) can be requested by e-mail to eudataact@miele.com with customer number and account e-mail, also sent straight to a recipient. Fees not mentioned.",
+  "sources": [
+    "https://developer.miele.com/eu-data-act",
+    "https://developer.miele.com/terms-of-use"
+  ],
+  "last_checked": "2026-11-28"
+}

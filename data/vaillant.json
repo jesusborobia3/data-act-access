@@ -1,0 +1,25 @@
+{
+  "id": "vaillant",
+  "maker": "Vaillant Group",
+  "brands": [
+    "Vaillant",
+    "myVAILLANT",
+    "eRELAX",
+    "vSMART",
+    "MiGo"
+  ],
+  "category": "heating",
+  "channel": "portal-download",
+  "delivery": "one-off",
+  "formats": [
+    "JSON"
+  ],
+  "cost": "unknown",
+  "request_url": "https://www.eu-data-act.vaillant-group.com/",
+  "docs_url": "https://vaillant.com/eu-data-act/",
+  "notes": "myVAILLANT app → Your account → 'Download your product raw data'. eRELAX, vSMART and MiGo users (and third parties) use the web request form; Vaillant verifies, then sends download instructions. JSON files under 10 kB. No API mentioned.",
+  "sources": [
+    "https://vaillant.com/eu-data-act/"
+  ],
+  "last_checked": "2026-11-28"
+}
