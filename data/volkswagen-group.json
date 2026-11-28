@@ -1,0 +1,43 @@
+{
+  "id": "volkswagen-group",
+  "maker": "Volkswagen Group",
+  "brands": [
+    "Volkswagen",
+    "VW Commercial Vehicles",
+    "Škoda",
+    "SEAT",
+    "Cupra",
+    "Audi",
+    "Bentley",
+    "MAN",
+    "Elli"
+  ],
+  "category": "car",
+  "channel": "portal-download",
+  "delivery": "delayed",
+  "formats": [
+    "CSV",
+    "JSON",
+    "Protobuf"
+  ],
+  "cost": "unknown",
+  "request_url": "https://eu-data-act.vwgroup-datahub.com/de/en/eu-data-act.html",
+  "notes": "Log in with the brand ID, verify you use the vehicle, then request historical or continuous data and download files in the portal. Users report previous-day data only. Wallbox and public charging data can be requested without login.",
+  "integrations": [
+    {
+      "name": "HA_VAG-EU-Data-Act",
+      "url": "https://github.com/TommiG1/HA_VAG-EU-Data-Act"
+    }
+  ],
+  "community_reports": [
+    {
+      "summary": "evcc users: only previous-day files (CSV, JSON, Protobuf), no real-time machine access",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://eu-data-act.vwgroup-datahub.com/de/en/eu-data-act.html",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

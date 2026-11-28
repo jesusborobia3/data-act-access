@@ -1,0 +1,23 @@
+{
+  "id": "viessmann",
+  "maker": "Viessmann Climate Solutions",
+  "brands": [
+    "Viessmann",
+    "ViCare"
+  ],
+  "category": "heating",
+  "channel": "api",
+  "delivery": "realtime",
+  "formats": [
+    "JSON"
+  ],
+  "cost": "free-with-limits",
+  "cost_notes": "Developer portal free; higher API call volumes need a paid plan.",
+  "request_url": "https://developer.viessmann-climatesolutions.com/start/EU-Data-Act.html",
+  "docs_url": "https://developer.viessmann-climatesolutions.com/start/EU-Data-Act.html",
+  "notes": "Log in with the ViCare account, create an API key and use OAuth2. Covers heating, ventilation, PV storage, inverters, wallboxes and thermostats.",
+  "sources": [
+    "https://developer.viessmann-climatesolutions.com/start/EU-Data-Act.html"
+  ],
+  "last_checked": "2026-11-28"
+}

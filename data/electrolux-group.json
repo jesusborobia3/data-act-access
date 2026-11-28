@@ -1,0 +1,18 @@
+{
+  "id": "electrolux-group",
+  "maker": "Electrolux Group",
+  "brands": [
+    "Electrolux"
+  ],
+  "category": "appliance",
+  "channel": "email",
+  "delivery": "one-off",
+  "formats": [],
+  "cost": "free",
+  "request_url": "mailto:appliance.data@electrolux.com",
+  "notes": "Request by e-mail. Third-party sharing is requested from My Pages on electrolux.com and needs a contract with the third party. The page does not say whether AEG products use the same channel.",
+  "sources": [
+    "https://www.electroluxgroup.com/en/introduction-to-eu-data-act-44927/"
+  ],
+  "last_checked": "2026-11-28"
+}

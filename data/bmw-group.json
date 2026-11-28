@@ -1,0 +1,30 @@
+{
+  "id": "bmw-group",
+  "maker": "BMW Group",
+  "brands": [
+    "BMW",
+    "MINI"
+  ],
+  "category": "car",
+  "channel": "api",
+  "delivery": "realtime",
+  "formats": [
+    "JSON"
+  ],
+  "cost": "free-with-limits",
+  "cost_notes": "CarData is free for personal use only; third-party access is paid.",
+  "request_url": "https://bmw-cardata.bmwgroup.com/customer/public/api-documentation",
+  "docs_url": "https://bmw-cardata.bmwgroup.com/customer/public/api-documentation",
+  "notes": "My BMW app → Digital services → Car Data. API plus MQTT streaming.",
+  "community_reports": [
+    {
+      "summary": "evcc: API usable, MQTT streaming did not work at first; MINI misses the target SoC field",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "sources": [
+    "https://bmw-cardata.bmwgroup.com/customer/public/api-documentation",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

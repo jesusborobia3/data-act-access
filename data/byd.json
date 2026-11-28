@@ -1,0 +1,28 @@
+{
+  "id": "byd",
+  "maker": "BYD",
+  "brands": [
+    "BYD"
+  ],
+  "category": "car",
+  "channel": "email",
+  "delivery": "one-off",
+  "formats": [
+    "DBC",
+    "JSON"
+  ],
+  "cost": "free",
+  "request_url": "mailto:privacy.eu@byd.com",
+  "notes": "Request by e-mail to privacy.eu@byd.com or by post to BYD Europe B.V. (Schiedam, NL) with the subject \"Data-Act-Antrag\". No deadline beyond \"without undue delay\". A third-party cloud (Smartcar) is the workaround users mention.",
+  "sources": [
+    "https://www.byd.com/de/data-act-notice",
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28",
+  "community_reports": [
+    {
+      "summary": "evcc users: e-mail requests unanswered, one complaint filed with the Bundesnetzagentur",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ]
+}

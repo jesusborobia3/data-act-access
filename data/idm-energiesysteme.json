@@ -1,0 +1,18 @@
+{
+  "id": "idm-energiesysteme",
+  "maker": "iDM Energiesysteme",
+  "brands": [
+    "iDM"
+  ],
+  "category": "heating",
+  "channel": "installer",
+  "delivery": "unknown",
+  "formats": [],
+  "cost": "unknown",
+  "request_url": "https://www.idm-energie.at/en/eu-data-act/",
+  "notes": "End customers are told to contact their heating installer; there is also an enquiry form. Scope and format are not stated on the page.",
+  "sources": [
+    "https://www.idm-energie.at/en/eu-data-act/"
+  ],
+  "last_checked": "2026-11-28"
+}

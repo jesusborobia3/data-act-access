@@ -1,0 +1,25 @@
+{
+  "id": "bsh-home-connect",
+  "maker": "BSH Hausgeräte",
+  "brands": [
+    "Bosch",
+    "Siemens",
+    "Neff",
+    "Gaggenau",
+    "Constructa"
+  ],
+  "category": "appliance",
+  "channel": "api",
+  "delivery": "realtime",
+  "formats": [
+    "JSON"
+  ],
+  "cost": "free",
+  "request_url": "https://developer.home-connect.com/eu_data_act",
+  "docs_url": "https://developer.home-connect.com/eu_data_act",
+  "notes": "Real-time events via the Home Connect API with an EU developer account (tick the EU Data Act option in the profile). Historical data since 12 Sep 2025 via a one-off request form, delivered as JSON, not continuous.",
+  "sources": [
+    "https://developer.home-connect.com/eu_data_act"
+  ],
+  "last_checked": "2026-11-28"
+}

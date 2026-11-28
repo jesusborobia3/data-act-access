@@ -1,0 +1,27 @@
+{
+  "id": "renault-group",
+  "maker": "Renault Group",
+  "brands": [
+    "Renault",
+    "Dacia",
+    "Alpine"
+  ],
+  "category": "car",
+  "channel": "portal-download",
+  "delivery": "unknown",
+  "formats": [],
+  "cost": "paid",
+  "cost_notes": "Users report offers of about 3,000–4,000 € per month through Mobilize Data Solutions.",
+  "request_url": "https://datasolutions.mobilize.com/home",
+  "community_reports": [
+    {
+      "summary": "evcc users: only paid B2B offers; Renault treats SoC as out of scope",
+      "url": "https://github.com/evcc-io/evcc/discussions/23684"
+    }
+  ],
+  "notes": "Unconfirmed by a primary source: help wanted.",
+  "sources": [
+    "https://github.com/evcc-io/evcc/discussions/23684"
+  ],
+  "last_checked": "2026-11-28"
+}

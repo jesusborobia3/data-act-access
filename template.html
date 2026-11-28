@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Act Access: how to get your device data from each maker</title>
+<meta name="description" content="Community directory of how each manufacturer handles EU Data Act requests for data from connected appliances, heat pumps and cars.">
+<style>
+body{font-family:system-ui,sans-serif;margin:0 auto;max-width:90rem;padding:1rem;line-height:1.4}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border-bottom:1px solid #ddd;padding:.4rem;vertical-align:top;text-align:left}
+th{background:#f4f4f4;position:sticky;top:0}
+.grade{font-weight:bold;text-align:center;font-size:1.1rem}
+.gA{background:#c8f0c8}.gB{background:#e6f4c0}.gC{background:#fbeab8}.gD{background:#f6c4c4}.gu{background:#eee}
+.stale{background:#f6c4c4;padding:0 .3rem;border-radius:3px}
+.cta{background:#eef4ff;border:1px solid #b8ccf0;padding:.6rem 1rem;border-radius:6px}
+.reports{margin:.3rem 0 0;padding-left:1rem}
+small{color:#555}
+</style>
+</head>
+<body>
+<h1>Data Act Access</h1>
+<p>Since 12 September 2025 the EU Data Act (Regulation 2023/2854, Art. 4) lets the user of a connected product ask the maker for the data it generates, free of charge and, where technically feasible, continuously and in real time. Every maker implements it differently. This page lists <b>{{COUNT}}</b> makers: where to ask, what you get and how open it is. ({{SUMMARY}})</p>
+<p class="cta">Got a reply, a portal or a dead end from a maker? <a href="https://github.com/jesusborobia3/data-act-access/blob/main/CONTRIBUTING.md">Add or correct an entry</a>. No portal? Use the <a href="request.html">request template</a>.</p>
+<details><summary>Grades</summary><ul>{{LEGEND}}</ul></details>
+<p><label>Category <select id="cat" onchange="f()"><option value="">all</option><option>appliance</option><option>heating</option><option>car</option><option>ev-charging</option><option>energy</option><option>other</option></select></label></p>
+<table>
+<thead><tr><th>Grade</th><th>Maker</th><th>Channel</th><th>Delivery</th><th>Formats</th><th>Cost</th><th>Where</th><th>Integrations</th><th>Notes</th><th>Sources / checked</th></tr></thead>
+<tbody>
+{{ROWS}}
+</tbody>
+</table>
+<p><small>Not legal advice. Each entry describes what the maker documents publicly, with its source and the date it was last checked. Data: <a href="makers.json">makers.json</a> (CC BY 4.0). Code: MIT.</small></p>
+<script>function f(){var c=document.getElementById('cat').value;document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=!c||r.dataset.category===c?'':'none'})}</script>
+</body>
+</html>
