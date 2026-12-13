@@ -1,5 +1,7 @@
 # Data Act Access
 
+> **Archived on 13 December 2026.** This repo is read-only and the entries are no longer checked. Each entry keeps its source and check date; confirm with the maker before relying on it. The Art. 4 request template still applies.
+
 A sourced, community-maintained directory of **how each manufacturer lets you get the data from your connected product under the EU Data Act** (Regulation 2023/2854): appliances, heat pumps, cars, wallboxes.
 
 Since 12 September 2025 the user of a connected product can ask the maker for the data it generates (Art. 4). Every maker does it differently: a real-time API, a portal that hands out yesterday's files, an e-mail address, "ask your installer", or nothing that works. The evcc and Home Assistant communities collect this in long threads. This repo puts it in one table with a source and a check date per maker.
